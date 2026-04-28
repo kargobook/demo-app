@@ -1,6 +1,6 @@
 # CLAUDE.md — demo-app
 
-Public container image source for *Continuous Promotion with Kargo*.
+Public container image source for the kargo book.
 Canonical location: https://github.com/kargobook/demo-app
 
 Pre-built images are published at `ghcr.io/kargobook/demo-app` (tags: `1.0.0`, `1.1.0`).
